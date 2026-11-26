@@ -7,17 +7,19 @@ Hi and welcome to @rcfdtools, check all our projects here in https://github.com/
 
 Professional courses are specialized, career-oriented educational programs designed to equip you with practical skills and industry credentials. Unlike traditional academic degrees that focus on theory, our courses prioritize hands-on training to make you immediately job-ready or help you advance in your career.
 
-| Resource                                                                                        | Description                                                                         | Q-Level |
-|:------------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------|:-------:|
-| [:mortar_board:️TSIG](https://github.com/rcfdtools/R.TSIG/blob/main/README.md)                  | Geographic information systems applied in engineering (TSIG / PYAS)                 |  B,M,D  |
-| [:mortar_board:️HCMC](https://github.com/rcfdtools/R.HCMC/blob/main/README.md)                  | Computational tools for the 1D/2D design and modeling of winding channels           |  B,M,D  |
-| [:mortar_board:️DAPC](https://github.com/rcfdtools/R.DAPC/blob/main/README.md)                  | Computer aided drawing in engineering (CAD, GIS, BIM)                               |    B    |
-| [:mortar_board:️IAMB](https://github.com/rcfdtools/R.IAMB/blob/main/README.md)                  | Geographic information systems applied to environmental studies                     |   B,M   |
-| [:mortar_board:️SIGE](https://github.com/rcfdtools/R.SIGE/blob/main/README.md)                  | Geographic information systems applied to development and territorial planning (TP) |  B,M    |
-| [:mortar_board:️LTWB](https://github.com/rcfdtools/R.LTWB/blob/main/README.md)                  | Long-term hydrological water balance for estimating average flows using GIS         |  B,M,D  |
-| [:mortar_board:️WREM](https://github.com/rcfdtools/R.WREM/blob/main/README.md)                  | Water Resources Engineering and Management                                          |   B,M   |
-| [:mortar_board:️CTRG](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/README.md) | Collaborative teaching and research guide with GitHub (TeachingResearchGuide)       |   B,M   |
+| Resource                                                                                       | Description                                                                         | Duration (hr) | Credits |  Q-Level  |
+|:-----------------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------|:-------------:|:-------:|:---------:|
+| [:mortar_board:️TSIG](https://github.com/rcfdtools/R.TSIG/blob/main/README.md)                  | Geographic information systems applied in engineering (TSIG / PYAS)                 |      48       |   3.0   |   B,M,D   |
+| [:mortar_board:️HCMC](https://github.com/rcfdtools/R.HCMC/blob/main/README.md)                  | Computational tools for the 1D/2D design and modeling of winding channels           |      32       |   2.0   |   B,M,D   |
+| [:mortar_board:️DAPC](https://github.com/rcfdtools/R.DAPC/blob/main/README.md)                  | Computer aided drawing in engineering (CAD, GIS, BIM)                               |      48       |   3.0   |     B     |
+| [:mortar_board:️IAMB](https://github.com/rcfdtools/R.IAMB/blob/main/README.md)                  | Geographic information systems applied to environmental studies                     |      16       |   1.0   |    B,M    |
+| [:mortar_board:️SIGE](https://github.com/rcfdtools/R.SIGE/blob/main/README.md)                  | Geographic information systems applied to development and territorial planning (TP) |      32       |   2.0   |    B,M    |
+| [:mortar_board:️LTWB](https://github.com/rcfdtools/R.LTWB/blob/main/README.md)                  | Long-term hydrological water balance for estimating average flows using GIS         |      32       |   2.0   |   B,M,D   |
+| [:mortar_board:️WREM](https://github.com/rcfdtools/R.WREM/blob/main/README.md)                  | Water Resources Engineering and Management                                          |      24       |   1.5   |    B,M    |
+| [:mortar_board:️CTRG](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/README.md) | Collaborative teaching and research guide with GitHub (TeachingResearchGuide)       |       8       |   0.5   |    B,M    |
 
+> * A single academic credit include readings, workshops, project, test and research
+>
 > Applied levels of university qualification: B-Bachelor’s, M-Master’s, D-Doctorate
 
 
