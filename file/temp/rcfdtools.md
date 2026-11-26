@@ -1,5 +1,6 @@
 # Temp
 
+Hydraulic, Hydrologic and Water quality solvers: https://ponce.sdsu.edu/online_calc.php
 
 Ser coherente entre lo que se piensa, se elige, se dice y se hace.
 Casual -> Obligation -> Responsability
