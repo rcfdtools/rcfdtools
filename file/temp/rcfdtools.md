@@ -14,6 +14,11 @@ https://raw.githubusercontent.com/rcfdtools/R.GISMobile/refs/heads/main/file/par
 https://raw.githubusercontent.com/rcfdtools/R.GISMobile/refs/heads/main/file/parquet/25899_OSM_Road_202608.parquet
 
  if ( "25899_OrthoImage_10cm_CPBolivar83_202412@1" = 0, "25899_OrthoImage_10cm_CPBolivar83_202412@1"/0, "25899_OrthoImage_10cm_CPBolivar83_202412@1")
+
+Eduardo Behrentz
+Rafael Alberto Méndez Romero
+Joaquín Eduardo Uribe Franco
+Maura Teresa Acevedo Barón
  
 
 ## Pending task
@@ -144,5 +149,12 @@ https://www.datos.gov.co/Ambiente-y-Desarrollo-Sostenible/Cat-logo-Nacional-de-E
 
 
 "MpCodigo" NOT IN ('00000')
+
+
+
+## Reunión Especialización virtual
+
+Vicerectoría ha designado al CEH como responsable de la Especialización.
+Profesores con los que definieron los contenidos y alcances de los microcurrículos.
 
 
