@@ -149,7 +149,16 @@ https://www.datos.gov.co/Ambiente-y-Desarrollo-Sostenible/Cat-logo-Nacional-de-E
 
 ## Reunión Especialización virtual
 
-Vicerectoría ha designado al CEH como responsable de la Especialización.
+Vicerectoría ha designado al CEH como responsable de la especialización.
 Profesores con los que definieron los contenidos y alcances de los microcurrículos.
+Quienes son los profesores titulares y tutores virtuales designados.
+Duraciones específicas de cada unidad temática o por tema particular.
+En cada asignatura faltan las actividades transversales a la asignatura del proyecto integrador.
+Mnemónicos creados en Enlace Académico.
+Guías de talleres prácticos y paquetes de datos.
+Scripts en Python y libros de Jupiter.
+
+
+
 
 
