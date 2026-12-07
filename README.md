@@ -15,7 +15,7 @@ Professional courses are specialized, career-oriented educational programs desig
 | [:mortar_board:️IAMB](https://github.com/rcfdtools/R.IAMB/blob/main/README.md)                  | Geographic information systems applied to environmental studies                     |      16       |   1.0   |    B,M    |
 | [:mortar_board:️SIGE](https://github.com/rcfdtools/R.SIGE/blob/main/README.md)                  | Geographic information systems applied to development and territorial planning (TP) |      32       |   2.0   |    B,M    |
 | [:mortar_board:️LTWB](https://github.com/rcfdtools/R.LTWB/blob/main/README.md)                  | Long-term hydrological water balance for estimating average flows using GIS         |      32       |   2.0   |   B,M,D   |
-| [:mortar_board:️WREM](https://github.com/rcfdtools/R.WREM/blob/main/README.md)                  | Water Resources Engineering and Management                                          |      24       |   1.5   |    B,M    |
+| [:mortar_board:️WREM](https://github.com/rcfdtools/R.WREM/blob/main/README.md)                  | Water resources engineering and management                                          |      24       |   1.5   |    B,M    |
 | [:mortar_board:️CTRG](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/README.md) | Collaborative teaching and research guide with GitHub (TeachingResearchGuide)       |       8       |   0.5   |    B,M    |
 
 > A single academic credit include readings, workshops, project, test and research.
