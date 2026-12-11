@@ -5,6 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="8d9445cb-b793-45cb-8b3d-5131205cebdf" name="Changes" comment="General update.">
+      <change beforePath="$PROJECT_DIR$/../R.HydroTools/.idea/R.HydroTools.iml" beforeDir="false" afterPath="$PROJECT_DIR$/../R.HydroTools/.idea/R.HydroTools.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/rcfdtools.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/rcfdtools.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -20,7 +22,7 @@
     </option>
   </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../R.DAPC" />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../R.HydroTools" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
   &quot;lastFilter&quot;: {
@@ -48,6 +50,65 @@
     <commands />
     <urls />
   </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000000000002" />
+      <entry key="S5" value="1.0000008112937373" />
+      <entry key="S10" value="1.0017335890679417" />
+      <entry key="S30" value="1.3185057713674115" />
+      <entry key="S60" value="2.4089544896076727" />
+      <entry key="M2" value="4.995360584736094" />
+      <entry key="M5" value="13.235961359466073" />
+      <entry key="M10" value="24.800143785705036" />
+      <entry key="M15" value="33.031343626849605" />
+      <entry key="M30" value="48.47072091566796" />
+      <entry key="H1" value="65.49733019033118" />
+      <entry key="H2" value="81.78154307575632" />
+      <entry key="H4" value="94.10006524494693" />
+      <entry key="D1" value="107.78181233714128" />
+      <entry key="W1" value="110.52909504883402" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="1.0788344972440386E-286" />
+      <entry key="S30" value="1.1136304211498718E-95" />
+      <entry key="S60" value="6.579848705726153E-48" />
+      <entry key="M2" value="5.109703704614438E-24" />
+      <entry key="M5" value="1.1070082735671945E-9" />
+      <entry key="M10" value="6.653182631194618E-5" />
+      <entry key="M15" value="0.002606289108957287" />
+      <entry key="M30" value="0.10210164361234347" />
+      <entry key="H1" value="0.6390637978150276" />
+      <entry key="H2" value="1.5988273403258868" />
+      <entry key="H4" value="2.5288941062689116" />
+      <entry key="D1" value="3.7057127191014736" />
+      <entry key="W1" value="3.9565696315922025" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9138314502294005" />
+      <entry key="MS500" value="0.9821395952633915" />
+      <entry key="S2" value="0.9955046776706172" />
+      <entry key="S5" value="0.9982002508257443" />
+      <entry key="S10" value="1.0008320798189037" />
+      <entry key="S30" value="1.3181485049506254" />
+      <entry key="S60" value="2.4085466959876136" />
+      <entry key="M2" value="4.993991608399717" />
+      <entry key="M5" value="13.229002107367346" />
+      <entry key="M10" value="24.78959763957899" />
+      <entry key="M15" value="33.02330368819952" />
+      <entry key="M30" value="48.56438162643095" />
+      <entry key="H1" value="66.1306097767576" />
+      <entry key="H2" value="83.37674306758389" />
+      <entry key="H4" value="96.62686472408198" />
+      <entry key="D1" value="111.48712330614288" />
+      <entry key="W1" value="114.48560576618303" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 2
 }</component>
@@ -63,6 +124,8 @@
     &quot;Python.dhime_test.executor&quot;: &quot;Run&quot;,
     &quot;Python.extreme_tr_gis.executor&quot;: &quot;Run&quot;,
     &quot;Python.population.executor&quot;: &quot;Run&quot;,
+    &quot;Python.python_era5_spi_spei.executor&quot;: &quot;Run&quot;,
+    &quot;Python.python_era5_spi_spei_thornthwaite.executor&quot;: &quot;Run&quot;,
     &quot;Python.wrem.executor&quot;: &quot;Run&quot;,
     &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
@@ -80,7 +143,7 @@
     &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
     &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;Settings.Markdown.SmartKeys&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;,
     &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
     &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
@@ -118,14 +181,6 @@
       <workItem from="1770654951367" duration="350000" />
       <workItem from="1770738138109" duration="76000" />
       <workItem from="1771258416196" duration="23000" />
-    </task>
-    <task id="LOCAL-00789" summary="General update.">
-      <option name="closed" value="true" />
-      <created>1787593645408</created>
-      <option name="number" value="00789" />
-      <option name="presentableId" value="LOCAL-00789" />
-      <option name="project" value="LOCAL" />
-      <updated>1787593645408</updated>
     </task>
     <task id="LOCAL-00790" summary="General update.">
       <option name="closed" value="true" />
@@ -511,7 +566,15 @@
       <option name="project" value="LOCAL" />
       <updated>1794327331067</updated>
     </task>
-    <option name="localTasksCounter" value="838" />
+    <task id="LOCAL-00838" summary="General update.">
+      <option name="closed" value="true" />
+      <created>1796651197075</created>
+      <option name="number" value="00838" />
+      <option name="presentableId" value="LOCAL-00838" />
+      <option name="project" value="LOCAL" />
+      <updated>1796651197075</updated>
+    </task>
+    <option name="localTasksCounter" value="839" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
