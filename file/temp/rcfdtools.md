@@ -159,6 +159,43 @@ Guías de talleres prácticos y paquetes de datos.
 Scripts en Python y libros de Jupiter.
 
 
+## NISAR processing
+
+Why NISAR is the Most Important Earth Observation Mission Ever https://www.youtube.com/watch?v=QTIr9Qv3wEo
+How Radar Satellites See through Clouds (Synthetic Aperture Radar Explained) https://www.youtube.com/watch?v=zMsCyEAOrh0
+https://www.earthdata.nasa.gov/learn/tutorials/work-nisar-sample-data
+https://nisar-docs.asf.alaska.edu/using-qgis/
+0. From a polygon layer extract the layer extent into a CRS 4326. Processing Toolbox / Layer Tools / Extract Layer Extent
+1. Download two different date datesets in h5 format from https://search.asf.alaska.edu/
+Area of interest / Import file (shapefile)
+Product filters / Science Product: NISAR (GCOV are already the covariance matrix corrected)
+Product filters / Product Configuration: Production
+2. Export frequencyA/HVHV or HHHH in both dates to GeoTIFF images as Older_GCOV.tif and Newer_GCOV.tif
+3. Calculate the differences between two dates with Log-Ratio Calculation in Raster Calculator: (("Newer_GCOV_HVHV@1" > 0) AND ("Older_GCOV_HVHV@1" > 0)) * (10 * log10("Newer_GCOV_HVHV@1" / "Older_GCOV_HVHV@1")), save as Difference_GCOV_HVHV.tif
+4. Binarization with Raster Calculator (>2 or >3): if ( "Difference_GCOV_HVHV@1">2,1,0), save as Binary_GCOV_HVHV.tif
+
+
+### Choose the Right GCOV Subdataset
+
+GCOV files contain covariance matrix elements inside science/LSAR/GCOV/grids/frequencyA (and frequencyB if available). Pick the diagonal intensity terms—not the off-diagonal complex cross-products (HHHH, HVHV, VVVV):
+• HHHH or VVVV (Co-polarization): Best for detecting surface water/flooding (strong negative dB drop) and urban/man-made structures (strong positive dB spike due to double-bounce scattering).
+• HVHV (Cross-polarization): Best for tracking forest degradation, crop growth, or biomass changes (sensitive to volume scattering from vegetation).
+
+
+### Handle NoData & Zero Values
+
+GCOV rasters often have 0 or NaN values around the image borders (layover/shadow masks or swath edges). Dividing by 0 or taking log10(0) will produce inf or -inf pixels that break your color stretch.
+• Clean Expression: To prevent division-by-zero errors directly inside the Raster Calculator, mask out zero or negative pixels using a conditional multiplier: 
+
+(("Newer_GCOV@1" > 0) AND ("Older_GCOV@1" > 0)) * (10 * log10("Newer_GCOV@1" / "Older_GCOV@1"))
+
+
+### Interpret and Style the Output
+
+• How to Read Values. Values near 0 dB indicate no change. A +3 dB change means radar backscatter power doubled in the newer image, while -3 dB means it halved.
+• Symbology. Open Layer Properties > Symbology, set Render Type to Singleband pseudocolor, and apply a diverging color ramp (such as RdBu or BrBG) centered at 0 (e.g., Min -5, Max +5) to clearly highlight backscatter increases versus decreases.
+• Speckle Reduction (Optional). SAR images naturally contain grainy speckle noise. If the difference map looks noisy, run GDAL > Raster analysis > Sieve or apply a Median Filter (via SAGA or GRASS in the Processing Toolbox) before or after calculating the ratio.
+
 
 
 
