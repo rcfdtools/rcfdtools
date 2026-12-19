@@ -4,7 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="8d9445cb-b793-45cb-8b3d-5131205cebdf" name="Changes" comment="General update." />
+    <list default="true" id="8d9445cb-b793-45cb-8b3d-5131205cebdf" name="Changes" comment="General update.">
+      <change beforePath="$PROJECT_DIR$/../R.HydroTools/file/src/python_nisar_clip.py" beforeDir="false" afterPath="$PROJECT_DIR$/../R.HydroTools/file/src/python_nisar_clip.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/data/NISAR/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/data/NISAR/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -18,7 +22,7 @@
     </option>
   </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../R.HydroTools" />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../R.TSIG" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
   &quot;lastFilter&quot;: {
@@ -48,61 +52,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0011939846660622" />
-      <entry key="MS500" value="1.2680071848301915" />
-      <entry key="S2" value="2.3259046656116826" />
-      <entry key="S5" value="4.169281266212523" />
-      <entry key="S10" value="6.011691546252835" />
-      <entry key="S30" value="8.455963982581112" />
-      <entry key="S60" value="10.709042517239945" />
-      <entry key="M2" value="16.730511370532327" />
-      <entry key="M5" value="36.81289659371799" />
-      <entry key="M10" value="58.1905727572502" />
-      <entry key="M15" value="71.71981127299607" />
-      <entry key="M30" value="95.25385595317702" />
-      <entry key="H1" value="123.98412034164596" />
-      <entry key="H2" value="179.45391764305134" />
-      <entry key="H4" value="258.67808171604565" />
-      <entry key="D1" value="400.70715150376174" />
-      <entry key="W1" value="437.40890291700435" />
+      <entry key="MS100" value="1.0000000000002183" />
+      <entry key="MS500" value="1.0035455906122308" />
+      <entry key="S2" value="1.460456386367755" />
+      <entry key="S5" value="2.461202622188954" />
+      <entry key="S10" value="3.790796774048119" />
+      <entry key="S30" value="8.473421939999307" />
+      <entry key="S60" value="12.50188809620953" />
+      <entry key="M2" value="16.125536421359854" />
+      <entry key="M5" value="19.311760731696303" />
+      <entry key="M10" value="22.308521195747566" />
+      <entry key="M15" value="28.633493533944947" />
+      <entry key="M30" value="57.836760712749225" />
+      <entry key="H1" value="109.52177728077714" />
+      <entry key="H2" value="185.89326600529222" />
+      <entry key="H4" value="284.3309850140586" />
+      <entry key="D1" value="465.0110884232306" />
+      <entry key="W1" value="513.2659709449039" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
       <entry key="S2" value="0.0" />
-      <entry key="S5" value="3.4076104406053536E-173" />
-      <entry key="S10" value="5.837474146071528E-87" />
-      <entry key="S30" value="1.8005630076351868E-29" />
-      <entry key="S60" value="4.243304146105001E-15" />
-      <entry key="M2" value="6.514064895366794E-8" />
-      <entry key="M5" value="0.0013351831174847372" />
-      <entry key="M10" value="0.036540157600749835" />
-      <entry key="M15" value="0.11011511872615332" />
-      <entry key="M30" value="0.3319218536698032" />
-      <entry key="H1" value="0.5945857008432982" />
-      <entry key="H2" value="1.0312572107489" />
-      <entry key="H4" value="1.9147967779752273" />
-      <entry key="D1" value="4.174745278679796" />
-      <entry key="W1" value="4.870783978937396" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="3.091646064628769E-202" />
+      <entry key="S30" value="6.761814564164557E-68" />
+      <entry key="S60" value="2.60034893123299E-34" />
+      <entry key="M2" value="1.6125597450119444E-17" />
+      <entry key="M5" value="1.918696686955817E-7" />
+      <entry key="M10" value="4.3802930118429115E-4" />
+      <entry key="M15" value="0.005767692733245755" />
+      <entry key="M30" value="0.07596498027950094" />
+      <entry key="H1" value="0.2844482405440238" />
+      <entry key="H2" value="0.7132822122897787" />
+      <entry key="H4" value="1.5924649627183463" />
+      <entry key="D1" value="4.0484413175305125" />
+      <entry key="W1" value="4.849454062942761" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9341240922761282" />
-      <entry key="MS500" value="1.2494825015579731" />
-      <entry key="S2" value="2.3168780188017197" />
-      <entry key="S5" value="4.162797128700712" />
-      <entry key="S10" value="6.007073704283775" />
-      <entry key="S30" value="8.453835076961274" />
-      <entry key="S60" value="10.707674905922277" />
-      <entry key="M2" value="16.72897172785052" />
-      <entry key="M5" value="36.81155753377169" />
-      <entry key="M10" value="58.223720887046944" />
-      <entry key="M15" value="71.82593704631184" />
-      <entry key="M30" value="95.58138686021711" />
-      <entry key="H1" value="124.57474438585119" />
-      <entry key="H2" value="180.4816692507556" />
-      <entry key="H4" value="260.5900846241749" />
-      <entry key="D1" value="404.8811172701867" />
-      <entry key="W1" value="442.27956377699616" />
+      <entry key="MS100" value="0.9395227492142112" />
+      <entry key="MS500" value="0.9910799958850026" />
+      <entry key="S2" value="1.455082706701815" />
+      <entry key="S5" value="2.4571324865414583" />
+      <entry key="S10" value="3.7876829923384028" />
+      <entry key="S30" value="8.471289031647501" />
+      <entry key="S60" value="12.5003165420524" />
+      <entry key="M2" value="16.124506254980933" />
+      <entry key="M5" value="19.31124898101294" />
+      <entry key="M10" value="22.308369343823262" />
+      <entry key="M15" value="28.638161346771565" />
+      <entry key="M30" value="57.91028585147998" />
+      <entry key="H1" value="109.80297645422309" />
+      <entry key="H2" value="186.6031878175743" />
+      <entry key="H4" value="285.92057575315965" />
+      <entry key="D1" value="469.05866863531884" />
+      <entry key="W1" value="518.1152870470826" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -113,41 +117,41 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ASKED_MARK_IGNORED_FILES_AS_EXCLUDED": "true",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.dhime_test.executor": "Run",
-    "Python.extreme_tr_gis.executor": "Run",
-    "Python.population.executor": "Run",
-    "Python.python_era5_spi_spei.executor": "Run",
-    "Python.python_era5_spi_spei_thornthwaite.executor": "Run",
-    "Python.python_nisar_clip.executor": "Run",
-    "Python.python_subset_h5.executor": "Run",
-    "Python.python_subset_h5_A.executor": "Run",
-    "Python.python_subset_h5_B.executor": "Run",
-    "Python.wrem.executor": "Run",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "ai.playground.ignore.import.keys.banner.in.settings": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "main",
-    "ignore.virus.scanning.warn.message": "true",
-    "junie.onboarding.icon.badge.shown": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
-    "to.speed.mode.migration.done": "true",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_MARK_IGNORED_FILES_AS_EXCLUDED&quot;: &quot;true&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.dhime_test.executor&quot;: &quot;Run&quot;,
+    &quot;Python.extreme_tr_gis.executor&quot;: &quot;Run&quot;,
+    &quot;Python.population.executor&quot;: &quot;Run&quot;,
+    &quot;Python.python_era5_spi_spei.executor&quot;: &quot;Run&quot;,
+    &quot;Python.python_era5_spi_spei_thornthwaite.executor&quot;: &quot;Run&quot;,
+    &quot;Python.python_nisar_clip.executor&quot;: &quot;Run&quot;,
+    &quot;Python.python_subset_h5.executor&quot;: &quot;Run&quot;,
+    &quot;Python.python_subset_h5_A.executor&quot;: &quot;Run&quot;,
+    &quot;Python.python_subset_h5_B.executor&quot;: &quot;Run&quot;,
+    &quot;Python.wrem.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;ai.playground.ignore.import.keys.banner.in.settings&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -181,14 +185,6 @@
       <workItem from="1770654951367" duration="350000" />
       <workItem from="1770738138109" duration="76000" />
       <workItem from="1771258416196" duration="23000" />
-    </task>
-    <task id="LOCAL-00811" summary="General update.">
-      <option name="closed" value="true" />
-      <created>1788796768466</created>
-      <option name="number" value="00811" />
-      <option name="presentableId" value="LOCAL-00811" />
-      <option name="project" value="LOCAL" />
-      <updated>1788796768467</updated>
     </task>
     <task id="LOCAL-00812" summary="General update.">
       <option name="closed" value="true" />
@@ -574,7 +570,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797704256375</updated>
     </task>
-    <option name="localTasksCounter" value="860" />
+    <task id="LOCAL-00860" summary="General update.">
+      <option name="closed" value="true" />
+      <created>1797704450957</created>
+      <option name="number" value="00860" />
+      <option name="presentableId" value="LOCAL-00860" />
+      <option name="project" value="LOCAL" />
+      <updated>1797704450958</updated>
+    </task>
+    <option name="localTasksCounter" value="861" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
