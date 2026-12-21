@@ -5,7 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="8d9445cb-b793-45cb-8b3d-5131205cebdf" name="Changes" comment="General update.">
-      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/data/NISAR/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/data/NISAR/Readme.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../R.HydroTools/file/src/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.HydroTools/file/src/arcgispro_station_len_years.py" beforeDir="false" afterPath="$PROJECT_DIR$/../R.HydroTools/file/src/arcgispro_station_len_years.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -20,7 +22,7 @@
     </option>
   </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../R.TSIG" />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../R.HydroTools" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
   &quot;lastFilter&quot;: {
@@ -50,61 +52,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0421010493356653" />
-      <entry key="MS500" value="1.5398753590589642" />
-      <entry key="S2" value="2.3756849574361767" />
-      <entry key="S5" value="4.03122578137987" />
-      <entry key="S10" value="6.322830088978246" />
-      <entry key="S30" value="10.254910730224712" />
-      <entry key="S60" value="12.174337349658797" />
-      <entry key="M2" value="16.248526209977584" />
-      <entry key="M5" value="32.06143516465394" />
-      <entry key="M10" value="48.4893725886072" />
-      <entry key="M15" value="60.177519809613095" />
-      <entry key="M30" value="93.81418327594292" />
-      <entry key="H1" value="148.80343834288715" />
-      <entry key="H2" value="228.4868524830594" />
-      <entry key="H4" value="330.2097492632306" />
-      <entry key="D1" value="517.5963654216836" />
-      <entry key="W1" value="567.8867949637392" />
+      <entry key="MS100" value="1.00010053601285" />
+      <entry key="MS500" value="1.1586588607524757" />
+      <entry key="S2" value="1.6311260160687509" />
+      <entry key="S5" value="1.8319184676812663" />
+      <entry key="S10" value="1.9242411811689455" />
+      <entry key="S30" value="2.619227334448483" />
+      <entry key="S60" value="4.5813491029789555" />
+      <entry key="M2" value="9.138355397580597" />
+      <entry key="M5" value="23.61135532878622" />
+      <entry key="M10" value="43.896903713344415" />
+      <entry key="M15" value="59.13592860219792" />
+      <entry key="M30" value="97.38075669344599" />
+      <entry key="H1" value="156.3232534891346" />
+      <entry key="H2" value="239.76196941916004" />
+      <entry key="H4" value="345.00170218738236" />
+      <entry key="D1" value="539.1872152152116" />
+      <entry key="W1" value="591.5090353340672" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
       <entry key="S2" value="0.0" />
       <entry key="S5" value="0.0" />
-      <entry key="S10" value="1.762448223505497E-220" />
-      <entry key="S30" value="5.606675949251701E-74" />
-      <entry key="S60" value="2.367842044827251E-37" />
-      <entry key="M2" value="4.866047723591751E-19" />
-      <entry key="M5" value="4.7301024313566815E-8" />
-      <entry key="M10" value="2.1748798659620153E-4" />
-      <entry key="M15" value="0.003616514320463879" />
-      <entry key="M30" value="0.060153024152728725" />
-      <entry key="H1" value="0.25311930543683303" />
-      <entry key="H2" value="0.6728564237339354" />
-      <entry key="H4" value="1.5466797173924087" />
-      <entry key="D1" value="4.028805172000954" />
-      <entry key="W1" value="4.84608687197114" />
+      <entry key="S10" value="1.1071559799633886E-237" />
+      <entry key="S30" value="1.0345137563550302E-79" />
+      <entry key="S60" value="3.216385792088739E-40" />
+      <entry key="M2" value="1.7934285020844105E-20" />
+      <entry key="M5" value="1.2632043920408989E-8" />
+      <entry key="M10" value="1.1239236593486426E-4" />
+      <entry key="M15" value="0.002328937763265111" />
+      <entry key="M30" value="0.04827155764130766" />
+      <entry key="H1" value="0.22674733611500722" />
+      <entry key="H2" value="0.6368407786570623" />
+      <entry key="H4" value="1.5047162851280087" />
+      <entry key="D1" value="4.0103779562309025" />
+      <entry key="W1" value="4.842914168330081" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9723146595464511" />
-      <entry key="MS500" value="1.5187135355684325" />
-      <entry key="S2" value="2.3679660305390255" />
-      <entry key="S5" value="4.026228508839971" />
-      <entry key="S10" value="6.3190208861651245" />
-      <entry key="S30" value="10.2529119856268" />
-      <entry key="S60" value="12.173148714768116" />
-      <entry key="M2" value="16.247678009449398" />
-      <entry key="M5" value="32.06068632116215" />
-      <entry key="M10" value="48.48885782362525" />
-      <entry key="M15" value="60.180113417970965" />
-      <entry key="M30" value="93.87221348691946" />
-      <entry key="H1" value="149.05356408962072" />
-      <entry key="H2" value="229.1564859330014" />
-      <entry key="H4" value="331.7536104005886" />
-      <entry key="D1" value="521.6243090977748" />
-      <entry key="W1" value="572.7327433166106" />
+      <entry key="MS100" value="0.9266812173596679" />
+      <entry key="MS500" value="1.1411242307187017" />
+      <entry key="S2" value="1.6249194969760876" />
+      <entry key="S5" value="1.829127068311445" />
+      <entry key="S10" value="1.9227749486639005" />
+      <entry key="S30" value="2.618522810396682" />
+      <entry key="S60" value="4.5806260015333535" />
+      <entry key="M2" value="9.13752432185791" />
+      <entry key="M5" value="23.61052288345727" />
+      <entry key="M10" value="43.896227640851095" />
+      <entry key="M15" value="59.13729973144776" />
+      <entry key="M30" value="97.4271608717738" />
+      <entry key="H1" value="156.5472333431928" />
+      <entry key="H2" value="240.39571581936343" />
+      <entry key="H4" value="346.5036541466307" />
+      <entry key="D1" value="543.1967318766824" />
+      <entry key="W1" value="596.3518105389165" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -183,62 +185,6 @@
       <workItem from="1770654951367" duration="350000" />
       <workItem from="1770738138109" duration="76000" />
       <workItem from="1771258416196" duration="23000" />
-    </task>
-    <task id="LOCAL-00814" summary="General update.">
-      <option name="closed" value="true" />
-      <created>1788797669731</created>
-      <option name="number" value="00814" />
-      <option name="presentableId" value="LOCAL-00814" />
-      <option name="project" value="LOCAL" />
-      <updated>1788797669731</updated>
-    </task>
-    <task id="LOCAL-00815" summary="General update.">
-      <option name="closed" value="true" />
-      <created>1788801639651</created>
-      <option name="number" value="00815" />
-      <option name="presentableId" value="LOCAL-00815" />
-      <option name="project" value="LOCAL" />
-      <updated>1788801639651</updated>
-    </task>
-    <task id="LOCAL-00816" summary="General update.">
-      <option name="closed" value="true" />
-      <created>1788802575208</created>
-      <option name="number" value="00816" />
-      <option name="presentableId" value="LOCAL-00816" />
-      <option name="project" value="LOCAL" />
-      <updated>1788802575209</updated>
-    </task>
-    <task id="LOCAL-00817" summary="General update.">
-      <option name="closed" value="true" />
-      <created>1789390478692</created>
-      <option name="number" value="00817" />
-      <option name="presentableId" value="LOCAL-00817" />
-      <option name="project" value="LOCAL" />
-      <updated>1789390478692</updated>
-    </task>
-    <task id="LOCAL-00818" summary="General update.">
-      <option name="closed" value="true" />
-      <created>1789390585397</created>
-      <option name="number" value="00818" />
-      <option name="presentableId" value="LOCAL-00818" />
-      <option name="project" value="LOCAL" />
-      <updated>1789390585397</updated>
-    </task>
-    <task id="LOCAL-00819" summary="General update.">
-      <option name="closed" value="true" />
-      <created>1789400001415</created>
-      <option name="number" value="00819" />
-      <option name="presentableId" value="LOCAL-00819" />
-      <option name="project" value="LOCAL" />
-      <updated>1789400001416</updated>
-    </task>
-    <task id="LOCAL-00820" summary="General update.">
-      <option name="closed" value="true" />
-      <created>1789400084724</created>
-      <option name="number" value="00820" />
-      <option name="presentableId" value="LOCAL-00820" />
-      <option name="project" value="LOCAL" />
-      <updated>1789400084724</updated>
     </task>
     <task id="LOCAL-00821" summary="General update.">
       <option name="closed" value="true" />
@@ -576,7 +522,63 @@
       <option name="project" value="LOCAL" />
       <updated>1797715851599</updated>
     </task>
-    <option name="localTasksCounter" value="863" />
+    <task id="LOCAL-00863" summary="General update.">
+      <option name="closed" value="true" />
+      <created>1797715976565</created>
+      <option name="number" value="00863" />
+      <option name="presentableId" value="LOCAL-00863" />
+      <option name="project" value="LOCAL" />
+      <updated>1797715976565</updated>
+    </task>
+    <task id="LOCAL-00864" summary="General update.">
+      <option name="closed" value="true" />
+      <created>1797716000335</created>
+      <option name="number" value="00864" />
+      <option name="presentableId" value="LOCAL-00864" />
+      <option name="project" value="LOCAL" />
+      <updated>1797716000335</updated>
+    </task>
+    <task id="LOCAL-00865" summary="General update.">
+      <option name="closed" value="true" />
+      <created>1797716027895</created>
+      <option name="number" value="00865" />
+      <option name="presentableId" value="LOCAL-00865" />
+      <option name="project" value="LOCAL" />
+      <updated>1797716027895</updated>
+    </task>
+    <task id="LOCAL-00866" summary="General update.">
+      <option name="closed" value="true" />
+      <created>1797716041858</created>
+      <option name="number" value="00866" />
+      <option name="presentableId" value="LOCAL-00866" />
+      <option name="project" value="LOCAL" />
+      <updated>1797716041858</updated>
+    </task>
+    <task id="LOCAL-00867" summary="General update.">
+      <option name="closed" value="true" />
+      <created>1797716171875</created>
+      <option name="number" value="00867" />
+      <option name="presentableId" value="LOCAL-00867" />
+      <option name="project" value="LOCAL" />
+      <updated>1797716171875</updated>
+    </task>
+    <task id="LOCAL-00868" summary="General update.">
+      <option name="closed" value="true" />
+      <created>1797716182678</created>
+      <option name="number" value="00868" />
+      <option name="presentableId" value="LOCAL-00868" />
+      <option name="project" value="LOCAL" />
+      <updated>1797716182678</updated>
+    </task>
+    <task id="LOCAL-00869" summary="General update.">
+      <option name="closed" value="true" />
+      <created>1797716226646</created>
+      <option name="number" value="00869" />
+      <option name="presentableId" value="LOCAL-00869" />
+      <option name="project" value="LOCAL" />
+      <updated>1797716226646</updated>
+    </task>
+    <option name="localTasksCounter" value="870" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
