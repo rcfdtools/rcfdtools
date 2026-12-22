@@ -5,25 +5,25 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="8d9445cb-b793-45cb-8b3d-5131205cebdf" name="Changes" comment="General update.">
-      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/Readme.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/cad/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/cad/Readme.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/data/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/data/Readme.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/dem/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/dem/Readme.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/gdb/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/gdb/Readme.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/graph/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/graph/Readme.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/grid/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/grid/Readme.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/hec/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/hec/Readme.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/lyr/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/lyr/Readme.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/map/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/map/Readme.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/output/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/output/Readme.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/projectionfile/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/projectionfile/Readme.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/ref/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/ref/Readme.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/report/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/report/Readme.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/shp/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/shp/Readme.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/src/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/src/Readme.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/table/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/table/Readme.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/temp/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/temp/Readme.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/tool/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/tool/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.HCMC/file/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.HCMC/file/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.HCMC/file/cad/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.HCMC/file/cad/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.HCMC/file/data/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.HCMC/file/data/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.HCMC/file/dem/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.HCMC/file/dem/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.HCMC/file/gdb/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.HCMC/file/gdb/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.HCMC/file/graph/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.HCMC/file/graph/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.HCMC/file/grid/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.HCMC/file/grid/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.HCMC/file/lyr/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.HCMC/file/lyr/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.HCMC/file/map/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.HCMC/file/map/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.HCMC/file/output/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.HCMC/file/output/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.HCMC/file/projectionfile/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.HCMC/file/projectionfile/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.HCMC/file/ref/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.HCMC/file/ref/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.HCMC/file/report/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.HCMC/file/report/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.HCMC/file/shp/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.HCMC/file/shp/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.HCMC/file/src/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.HCMC/file/src/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.HCMC/file/table/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.HCMC/file/table/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.HCMC/file/temp/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.HCMC/file/temp/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.HCMC/file/tool/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.HCMC/file/tool/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -38,7 +38,7 @@
     </option>
   </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../R.TSIG" />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../R.HCMC" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
   &quot;lastFilter&quot;: {
@@ -68,23 +68,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000297347314475" />
-      <entry key="S2" value="1.2033287139168656" />
-      <entry key="S5" value="2.596124102999948" />
-      <entry key="S10" value="4.748145245843098" />
-      <entry key="S30" value="10.475781773718953" />
-      <entry key="S60" value="14.34017739871709" />
-      <entry key="M2" value="17.312783169054693" />
-      <entry key="M5" value="21.846992142661954" />
-      <entry key="M10" value="30.612267951464027" />
-      <entry key="M15" value="40.14623150522475" />
-      <entry key="M30" value="63.74903904690921" />
-      <entry key="H1" value="89.37948896908479" />
-      <entry key="H2" value="116.95775521631683" />
-      <entry key="H4" value="189.38052278879607" />
-      <entry key="D1" value="601.9059800726618" />
-      <entry key="W1" value="799.5245580286045" />
+      <entry key="MS100" value="1.4665164957684036" />
+      <entry key="MS500" value="1.8585909656504365" />
+      <entry key="S2" value="2.158317533241152" />
+      <entry key="S5" value="3.5568355106369607" />
+      <entry key="S10" value="5.712080113618362" />
+      <entry key="S30" value="11.449190963962295" />
+      <entry key="S60" value="15.32196590766468" />
+      <entry key="M2" value="18.301786381749874" />
+      <entry key="M5" value="22.841440348494377" />
+      <entry key="M10" value="31.608378083968372" />
+      <entry key="M15" value="41.14283054129978" />
+      <entry key="M30" value="64.74633875891442" />
+      <entry key="H1" value="90.37759597649627" />
+      <entry key="H2" value="117.95651666965118" />
+      <entry key="H4" value="190.37952004538852" />
+      <entry key="D1" value="602.905448903479" />
+      <entry key="W1" value="800.5244572338005" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -93,36 +93,36 @@
       <entry key="S5" value="0.0" />
       <entry key="S10" value="0.0" />
       <entry key="S30" value="0.0" />
-      <entry key="S60" value="8.062336571530388E-239" />
-      <entry key="M2" value="8.979051493075623E-120" />
-      <entry key="M5" value="2.4059809527118264E-48" />
-      <entry key="M10" value="1.5511224815329924E-24" />
-      <entry key="M15" value="1.3399771796745173E-16" />
-      <entry key="M30" value="1.157873388540865E-8" />
-      <entry key="H1" value="1.1105217617332265E-4" />
-      <entry key="H2" value="0.014093644240320063" />
-      <entry key="H4" value="0.22384677468786907" />
-      <entry key="D1" value="2.9192279449731577" />
-      <entry key="W1" value="4.628116697366883" />
+      <entry key="S60" value="8.05209770444726E-239" />
+      <entry key="M2" value="8.973348151301848E-120" />
+      <entry key="M5" value="2.4053695408097513E-48" />
+      <entry key="M10" value="1.550925382091283E-24" />
+      <entry key="M15" value="1.3398636643113688E-16" />
+      <entry key="M30" value="1.1578243432272838E-8" />
+      <entry key="H1" value="1.1104982416897737E-4" />
+      <entry key="H2" value="0.014093494992961062" />
+      <entry key="H4" value="0.2238455894504734" />
+      <entry key="D1" value="2.919225368816793" />
+      <entry key="W1" value="4.628116113907487" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.678302163723836" />
-      <entry key="MS500" value="0.9253334762852324" />
-      <entry key="S2" value="1.1829005622547741" />
-      <entry key="S5" value="2.5843053940135174" />
-      <entry key="S10" value="4.739409609211787" />
-      <entry key="S30" value="10.470481803683654" />
-      <entry key="S60" value="14.336748659012965" />
-      <entry key="M2" value="17.310772985075204" />
-      <entry key="M5" value="21.846014053122733" />
-      <entry key="M10" value="30.611578830365026" />
-      <entry key="M15" value="40.14555599357394" />
-      <entry key="M30" value="63.74832243062199" />
-      <entry key="H1" value="89.37898550274515" />
-      <entry key="H2" value="116.97135293977972" />
-      <entry key="H4" value="189.60367677259308" />
-      <entry key="D1" value="604.8245060581078" />
-      <entry key="W1" value="804.15252985926" />
+      <entry key="MS100" value="0.7829556442609737" />
+      <entry key="MS500" value="1.653024776355048" />
+      <entry key="S2" value="2.1012479510701345" />
+      <entry key="S5" value="3.5300621036534277" />
+      <entry key="S10" value="5.695815204295601" />
+      <entry key="S30" value="11.441366134223628" />
+      <entry key="S60" value="15.317271559587287" />
+      <entry key="M2" value="18.299142291504015" />
+      <entry key="M5" value="22.840208385837084" />
+      <entry key="M10" value="31.607561981526075" />
+      <entry key="M15" value="41.14207037247427" />
+      <entry key="M30" value="64.74557981488447" />
+      <entry key="H1" value="90.37707134154678" />
+      <entry key="H2" value="117.97010365942585" />
+      <entry key="H4" value="190.60266755275606" />
+      <entry key="D1" value="605.8239714309095" />
+      <entry key="W1" value="805.1524283549464" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -202,22 +202,6 @@
       <workItem from="1770654951367" duration="350000" />
       <workItem from="1770738138109" duration="76000" />
       <workItem from="1771258416196" duration="23000" />
-    </task>
-    <task id="LOCAL-00849" summary="General update.">
-      <option name="closed" value="true" />
-      <created>1797090921578</created>
-      <option name="number" value="00849" />
-      <option name="presentableId" value="LOCAL-00849" />
-      <option name="project" value="LOCAL" />
-      <updated>1797090921578</updated>
-    </task>
-    <task id="LOCAL-00850" summary="General update.">
-      <option name="closed" value="true" />
-      <created>1797511437121</created>
-      <option name="number" value="00850" />
-      <option name="presentableId" value="LOCAL-00850" />
-      <option name="project" value="LOCAL" />
-      <updated>1797511437121</updated>
     </task>
     <task id="LOCAL-00851" summary="General update.">
       <option name="closed" value="true" />
@@ -595,7 +579,23 @@
       <option name="project" value="LOCAL" />
       <updated>1797961226338</updated>
     </task>
-    <option name="localTasksCounter" value="898" />
+    <task id="LOCAL-00898" summary="General update.">
+      <option name="closed" value="true" />
+      <created>1797961416922</created>
+      <option name="number" value="00898" />
+      <option name="presentableId" value="LOCAL-00898" />
+      <option name="project" value="LOCAL" />
+      <updated>1797961416922</updated>
+    </task>
+    <task id="LOCAL-00899" summary="General update.">
+      <option name="closed" value="true" />
+      <created>1797961575760</created>
+      <option name="number" value="00899" />
+      <option name="presentableId" value="LOCAL-00899" />
+      <option name="project" value="LOCAL" />
+      <updated>1797961575760</updated>
+    </task>
+    <option name="localTasksCounter" value="900" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
