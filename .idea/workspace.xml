@@ -5,7 +5,25 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="8d9445cb-b793-45cb-8b3d-5131205cebdf" name="Changes" comment="General update.">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/cad/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/cad/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/data/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/data/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/dem/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/dem/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/gdb/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/gdb/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/graph/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/graph/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/grid/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/grid/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/hec/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/hec/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/lyr/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/lyr/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/map/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/map/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/output/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/output/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/projectionfile/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/projectionfile/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/ref/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/ref/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/report/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/report/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/shp/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/shp/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/src/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/src/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/table/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/table/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/temp/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/temp/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../R.TSIG/file/tool/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/../R.TSIG/file/tool/Readme.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -20,7 +38,7 @@
     </option>
   </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../R.HydroTools" />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../R.TSIG" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
   &quot;lastFilter&quot;: {
@@ -184,22 +202,6 @@
       <workItem from="1770654951367" duration="350000" />
       <workItem from="1770738138109" duration="76000" />
       <workItem from="1771258416196" duration="23000" />
-    </task>
-    <task id="LOCAL-00847" summary="General update.">
-      <option name="closed" value="true" />
-      <created>1797090717410</created>
-      <option name="number" value="00847" />
-      <option name="presentableId" value="LOCAL-00847" />
-      <option name="project" value="LOCAL" />
-      <updated>1797090717410</updated>
-    </task>
-    <task id="LOCAL-00848" summary="General update.">
-      <option name="closed" value="true" />
-      <created>1797090767529</created>
-      <option name="number" value="00848" />
-      <option name="presentableId" value="LOCAL-00848" />
-      <option name="project" value="LOCAL" />
-      <updated>1797090767529</updated>
     </task>
     <task id="LOCAL-00849" summary="General update.">
       <option name="closed" value="true" />
@@ -577,7 +579,23 @@
       <option name="project" value="LOCAL" />
       <updated>1797950886787</updated>
     </task>
-    <option name="localTasksCounter" value="896" />
+    <task id="LOCAL-00896" summary="General update.">
+      <option name="closed" value="true" />
+      <created>1797961173058</created>
+      <option name="number" value="00896" />
+      <option name="presentableId" value="LOCAL-00896" />
+      <option name="project" value="LOCAL" />
+      <updated>1797961173059</updated>
+    </task>
+    <task id="LOCAL-00897" summary="General update.">
+      <option name="closed" value="true" />
+      <created>1797961226338</created>
+      <option name="number" value="00897" />
+      <option name="presentableId" value="LOCAL-00897" />
+      <option name="project" value="LOCAL" />
+      <updated>1797961226338</updated>
+    </task>
+    <option name="localTasksCounter" value="898" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
