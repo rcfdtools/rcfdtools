@@ -18,7 +18,7 @@ Professional courses are specialized, career-oriented educational programs desig
 | [:mortar_board:️WREM](https://github.com/rcfdtools/R.WREM/blob/main/README.md)                  | Water resources engineering and management                                          |      24       |   1.5   |    B,M    |
 | [:mortar_board:️CTRG](https://github.com/rcfdtools/R.TeachingResearchGuide/blob/main/README.md) | Collaborative teaching and research guide with GitHub (TeachingResearchGuide)       |       8       |   0.5   |    B,M    |
 
-> A single academic credit include readings, workshops, project, test and research.
+> A single academic credit include readings, workshops, project, tests and research.
 > 
 > For each indicated duration hour, the student requires at least one independent study hour to complete the assignments. Two additional independent hours are recommended for optimal results.
 > 
