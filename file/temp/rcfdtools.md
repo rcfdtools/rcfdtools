@@ -57,6 +57,10 @@ https://raw.githubusercontent.com/rcfdtools/R.GISMobile/refs/heads/main/file/par
 * https://climatedataguide.ucar.edu/climate-data/standardized-precipitation-index-spi
 * 1https://www.escuelaing.edu.co/es/programas/curso-modelacion-hidrologica-e-hidraulica-en-ingenieria/
 
+Forcing Windows 11 rounded corners
+https://www.youtube.com/watch?v=bCin3gwoO2Q
+https://apps.microsoft.com/detail/9p8c5kcs2th9?hl=en-US&gl=US
+
 
 https://github.com/rcfdtools/rcfdtools/blob/main/file/report/PaperProposal.md
 | **“”**<br/><sub></sub> | Requires:<br/>• | Open   |
